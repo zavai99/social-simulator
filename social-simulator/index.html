@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>City Air Manager - เกมจัดการฝุ่น PM 2.5</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <h1>City Air Manager 🏙️</h1>
+        
+        <div class="stats-board">
+            <div class="stat">💰 งบประมาณ: <span id="budget">50</span>%</div>
+            <div class="stat">😊 ความสุข: <span id="approval">50</span>%</div>
+            <div class="stat">☁️ อากาศดี: <span id="air">50</span>%</div>
+        </div>
+
+        <div class="event-card">
+            <h2 id="event-title">โหลดข้อมูล...</h2>
+            <p id="event-desc">กำลังเตรียมเหตุการณ์...</p>
+        </div>
+
+        <div class="choices">
+            <button id="btn-choice1" onclick="makeChoice(0)">ตัวเลือกที่ 1</button>
+            <button id="btn-choice2" onclick="makeChoice(1)">ตัวเลือกที่ 2</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
